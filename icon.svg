@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Sky Hopper 2D icon</title>
+  <desc id="desc">Icône ronde avec ciel, piste et avion léger stylisé.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123c78"/>
+      <stop offset="0.58" stop-color="#54e0ff"/>
+      <stop offset="1" stop-color="#e8f8ff"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4baa62"/>
+      <stop offset="1" stop-color="#1b5639"/>
+    </linearGradient>
+    <linearGradient id="planeBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe8ef"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="circleClip">
+      <circle cx="256" cy="256" r="238"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="#07111f"/>
+  <circle cx="256" cy="256" r="246" fill="#0b1d33"/>
+
+  <g clip-path="url(#circleClip)">
+    <rect width="512" height="512" fill="url(#sky)"/>
+
+    <circle cx="386" cy="112" r="48" fill="#ffdf7a" opacity="0.95"/>
+    <circle cx="386" cy="112" r="94" fill="#ffcd6b" opacity="0.22"/>
+
+    <g opacity="0.72" fill="#ffffff">
+      <ellipse cx="118" cy="126" rx="46" ry="22"/>
+      <ellipse cx="154" cy="116" rx="54" ry="28"/>
+      <ellipse cx="198" cy="130" rx="48" ry="22"/>
+      <ellipse cx="330" cy="188" rx="38" ry="18" opacity="0.76"/>
+      <ellipse cx="360" cy="178" rx="48" ry="24" opacity="0.76"/>
+      <ellipse cx="404" cy="190" rx="42" ry="18" opacity="0.76"/>
+    </g>
+
+    <path d="M0 350 C82 318 132 330 202 306 C280 278 343 302 512 258 L512 512 L0 512 Z" fill="url(#ground)"/>
+    <path d="M-24 432 L536 310 L536 390 L-24 512 Z" fill="#202936"/>
+    <path d="M70 432 L124 420" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+    <path d="M184 408 L238 396" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+    <path d="M298 384 L352 372" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+    <path d="M412 360 L466 348" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+
+    <g filter="url(#shadow)" transform="translate(62 70) rotate(-9 205 180)">
+      <path d="M78 185 C105 151 195 142 273 154 C314 160 352 174 371 194 C345 213 287 224 212 222 C144 220 94 207 78 185 Z" fill="url(#planeBody)" stroke="#253247" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M210 151 L263 151 C247 176 217 181 182 176 Z" fill="#72cdf5" stroke="#253247" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M177 184 L34 165 L20 188 L180 209 Z" fill="#ffffff" stroke="#253247" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M116 176 L70 170" stroke="#e63b42" stroke-width="10" stroke-linecap="round"/>
+      <path d="M122 202 L72 196" stroke="#e63b42" stroke-width="10" stroke-linecap="round"/>
+      <path d="M104 188 L45 101 L84 183 Z" fill="#ffffff" stroke="#253247" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M99 195 L37 252 L126 212 Z" fill="#ffffff" stroke="#253247" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M364 193 L407 194" stroke="#253247" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="416" cy="194" rx="8" ry="48" fill="#ffffff" opacity="0.62"/>
+      <ellipse cx="416" cy="194" rx="48" ry="8" fill="#ffffff" opacity="0.42"/>
+      <path d="M183 218 L203 252 L254 252" fill="none" stroke="#1b2533" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="257" cy="252" r="14" fill="#111a25"/>
+      <path d="M203 252 L176 252" stroke="#1b2533" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="174" cy="252" r="12" fill="#111a25"/>
+    </g>
+  </g>
+
+  <circle cx="256" cy="256" r="238" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="10"/>
+  <path d="M116 64 C220 24 333 35 424 110" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" opacity="0.18"/>
+</svg>

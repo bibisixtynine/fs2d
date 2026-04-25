@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#07111f" />
+  <title>Sky Hopper 2D — Arcade Flight</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app" aria-label="Simulateur de vol 2D">
+    <canvas id="sim" aria-label="Vue principale du simulateur"></canvas>
+
+    <section id="hud" aria-label="Interface de pilotage">
+      <div class="topbar">
+        <div class="brand">✈️ Sky Hopper <span>2D</span></div>
+        <div id="mission" class="mission">Décollage piste Ouest → piste Est</div>
+        <button id="soundBtn" class="glass-btn" type="button" aria-label="Activer ou couper le son">🔊 Son</button>
+      </div>
+
+      <div id="toast" class="toast visible">
+        <strong>Prêt au décollage ✈️</strong><br />
+        Tire doucement le joystick vers le bas pour cabrer, pousse la puissance à droite.
+      </div>
+
+      <div class="controls" aria-label="Contrôles tactiles">
+        <div class="control-block">
+          <div class="control-label">PROFONDEUR</div>
+          <div id="stick" class="stick" role="slider" aria-label="Joystick de profondeur">
+            <div id="stickKnob" class="stick-knob"></div>
+          </div>
+          <div class="hint">↑ pique · ↓ cabre</div>
+        </div>
+
+        <div class="control-block throttle-block">
+          <div class="control-label">PUISSANCE</div>
+          <div id="throttle" class="throttle" role="slider" aria-label="Commande de puissance">
+            <div id="throttleFill" class="throttle-fill"></div>
+            <div id="throttleKnob" class="throttle-knob"></div>
+          </div>
+          <div class="hint">glisse verticalement</div>
+        </div>
+      </div>
+
+      <div class="desktop-help">
+        Clavier : ↑/↓ profondeur · ←/→ puissance · R redémarrer · M son
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

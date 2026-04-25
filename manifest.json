@@ -1,0 +1,10 @@
+{
+  "name": "Sky Hopper 2D",
+  "short_name": "SkyHopper",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "description": "Simulateur de vol 2D arcade-premium en JavaScript pur."
+}
